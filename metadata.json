@@ -1,0 +1,5 @@
+{
+  "name": "Fallacy Checker",
+  "description": "An application to analyze quotes and identify logical fallacies using AI, based on principles of sound reasoning without explicit religious context.",
+  "requestFramePermissions": []
+}
